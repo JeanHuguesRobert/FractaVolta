@@ -465,6 +465,10 @@ Willockx, B., Lavaert, C., & Cappelle, J. (2023). Performance evaluation of vert
 *Website: [fractavolta.com](https://fractavolta.com)*
 *Repository: [github.com/JeanHuguesRobert/FractaVolta](https://github.com/JeanHuguesRobert/FractaVolta)*
 *Contact: jhr@baronsmariani.org*
+## Related research — Minitelia (2026-11-27)
+
+The [New Social Contract research note](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) considers shared cognitive capacity and time-shiftable compute. Cost, energy, water, resource renewal and the constraints of interactive workloads should be evaluated separately from deferrable tasks. This is a candidate experimental context, not an energy or deployment commitment.
+
 <!-- BEGIN_AUTO: backlinks -->
 ### Backlinks
 

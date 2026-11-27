@@ -1594,3 +1594,6 @@ Recommended next action:
 - **Human validation needed:** public definition, RAIX scope, JavaScript positioning, exergy-routing formulation, MVP boundary, institutional references.
 - **Next useful action:** update `FractaVolta/research/index.md`, then produce either the MVP gateway spec or a short derived technical note.
 
+## Related research — federated cognitive infrastructure (2026-11-27)
+
+The [New Social Contract research note](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md) considers Minitelia and fractal cognitive funds as institutional applications of heterogeneous resource federation. Provider substitution, independent exit and the preservation of plural learning procedures are open research requirements, not validated capabilities.
