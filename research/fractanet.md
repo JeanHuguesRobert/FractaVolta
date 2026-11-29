@@ -12,7 +12,7 @@ canonical_url: "https://github.com/JeanHuguesRobert/FractaVolta/blob/main/resear
 version: "0.4.3-draft"
 status: "working-paper — capability-regimes integration pass under human validation"
 date: "2026-06-10"
-last_modified_at: "2026-09-26"
+last_modified_at: "2026-11-29"
 last_stamped_at: "2026-09-06"
 license: "CC BY-SA 4.0"
 language: "en"
@@ -137,6 +137,16 @@ classification_source: "cogentia.js"
 classification_version: "1"
 classification_rule: "research-paper"
 classification_confidence: "medium"
+update_policy: UP-DEFAULT-REVIEWED
+provenance:
+  origin_type: repository
+  origin_repository: JeanHuguesRobert/FractaVolta
+  origin_ref: 3e9a46595a85c883d4b89fd9cf064f5be39d301f
+  origin_date: "2026-05-31"
+  derived_from: []
+review:
+  status: unreviewed
+  reviewed_by: []
 ---
 
 ## 0. Corpus navigation
@@ -1227,6 +1237,18 @@ The architectural test is:
 This requires not only technical redundancy, but also traceability, exit rights, forkability, and explicit control-plane governance.
 
 ---
+
+### 22.1 Active portability and chosen interdependence — Principal decision, 2026-11-29
+
+The Principal adopted the following principles in French on 29 November 2026 (English rendering):
+
+> Sovereignty lies not in absolute independence, but in mastery of one's interdependencies, their free choice and their effective reversibility.
+
+> True portability of a system lies in its capacity to organize the replacement of its own dependencies.
+
+Fractanet is procedural, programmable and cumulative: it can mobilize existing capacities to compose, construct, validate and retain missing ones. Portability therefore includes the ability to organize a migration, not merely to export state or claim compatibility. Generate the glue required by a concrete dependency when needed; factor recurring mechanisms from observed uses rather than imposing a universal interface in advance. See [AbstractInox](https://github.com/JeanHuguesRobert/Inox/blob/master/research/abstract-inox-contract.md).
+
+Cogentia is itself the first experimental beneficiary of this principle. The [continuity Reality Test #350](https://github.com/JeanHuguesRobert/cogentia/issues/350) combines interchangeable Judgement and Coding providers, Cloudflare mediation, Oracle execution and COP-governed work continuity, at zero additional monetary budget. Demonstrate substitution by transferring actual work, its artifacts, authority and execution evidence across providers; distinguish tested components from the still-pending end-to-end result.
 
 ## 23. Fractanet as distributed gateway mesh
 
