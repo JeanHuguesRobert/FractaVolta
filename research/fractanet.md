@@ -9,10 +9,10 @@ x-email: "jhr@baronsmariani.org"
 x-website: "https://fractavolta.com"
 canonical_path: "FractaVolta/research/fractanet.md"
 canonical_url: "https://github.com/JeanHuguesRobert/FractaVolta/blob/main/research/fractanet.md"
-version: "0.4.3-draft"
+version: "0.4.4-draft"
 status: "working-paper — capability-regimes integration pass under human validation"
 date: "2026-06-10"
-last_modified_at: "2026-11-29"
+last_modified_at: "2026-12-03"
 last_stamped_at: "2026-09-06"
 license: "CC BY-SA 4.0"
 language: "en"
@@ -302,6 +302,10 @@ A still shorter architectural test:
 > **No single point of failure. No single point of capture.**
 
 These formulas are not slogans substituting for design. They are compression devices for the architecture developed below.
+
+### Store, Process & Forward — cognitive work
+
+For cognitive packets, Fractanet generalizes Store & Forward to Store, Process & Forward: each node may durably accept work, enrich its state using qualified available capabilities, and route the resulting continuation to the next suitable Hop. Routing depends on acquired results, mandate, remaining budget and availability; simultaneous availability is unnecessary. Credentials stay with their owning locality, while governed capabilities may be invoked remotely. See the [canonical cognitive routing specification](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_continuation_packet_routing.md) and its first systematic experimental consumer, the [Corpus Sleep Cycle](https://github.com/JeanHuguesRobert/cogentia/blob/main/docs/corpus-sleep-cycle-monte-carlo.md). This is an architectural commitment, not a claim of deployed distributed Judgment.
 
 ### 2.1 MVP constraint
 
