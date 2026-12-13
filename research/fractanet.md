@@ -1271,6 +1271,8 @@ Organic Development concerns how the system grows; Programmable Fractanet concer
 
 **Reality Test:** use the Looking for Gaffory directory as a bounded experiment in programmable Web interfaces: express the intended reader experience in natural language, build the reusable HTML/table vocabulary mainly in Inox, use existing browser libraries through small adapters when helpful, and compare the resulting program with the current generator. Measure total lifecycle cost, including coding inference, verification, time to Reality, time to effective repair, dependency and maintenance burden, and Principal attention. The decrease in code-production cost is the motivating hypothesis, not a quantified result of this experiment yet. The already useful HTML projection remains a reference for observable behaviour.
 
+The [Wiki Renaissance and Confederated AI-Assisted Programmable Wiki](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cogentia_commons_living_corpus.md#the-wiki-renaissance--programmable-and-confederated-hypertext-principal-direction-2026-12-13) give this direction a concrete user-facing expression: a continuum between linked knowledge, executable pages and distributed capabilities. Inox's historical living-organism ambition and SimpliWiki's executable pages supply the documented lineage; the confederation preserves local authority while supporting cooperation.
+
 ## 23. Fractanet as distributed gateway mesh
 
 Fractanet can begin as a programmable gateway, but it should not remain a centralized gateway.
