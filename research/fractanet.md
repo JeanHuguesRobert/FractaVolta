@@ -11,7 +11,7 @@ canonical_url: "https://github.com/JeanHuguesRobert/FractaVolta/blob/main/resear
 version: "0.4.4-draft"
 status: "working-paper — capability-regimes integration pass under human validation"
 date: "2026-06-10"
-last_modified_at: "2026-12-03"
+last_modified_at: "2026-12-13"
 last_stamped_at: "2026-09-06"
 license: "CC BY-SA 4.0"
 language: "en"
@@ -1251,6 +1251,25 @@ The Principal adopted the following principles in French on 29 November 2026 (En
 Fractanet is procedural, programmable and cumulative: it can mobilize existing capacities to compose, construct, validate and retain missing ones. Portability therefore includes the ability to organize a migration, not merely to export state or claim compatibility. Generate the glue required by a concrete dependency when needed; factor recurring mechanisms from observed uses rather than imposing a universal interface in advance. See [AbstractInox](https://github.com/JeanHuguesRobert/Inox/blob/master/research/abstract-inox-contract.md).
 
 Cogentia is itself the first experimental beneficiary of this principle. The [continuity Reality Test #350](https://github.com/JeanHuguesRobert/cogentia/issues/350) combines interchangeable Judgement and Coding providers, Cloudflare mediation, Oracle execution and COP-governed work continuity, at zero additional monetary budget. Demonstrate substitution by transferring actual work, its artifacts, authority and execution evidence across providers; distinguish tested components from the still-pending end-to-end result.
+
+### 22.2 Organic development and the changing economics of programming — Principal testimony and direction, 2026-12-13
+
+The Principal recalls that in the 1990s, when waterfall development was dominant in his professional environment, he challenged the dogma that bugs had to be avoided at almost any cost because fixing them late was extremely expensive. He describes his own lifelong practice as *développement organique* (Organic Development): grow working software through a succession of short cycles, observe its actual behaviour, discover defects early, and correct them while the cost of change remains low. This is his first-hand account, not a claim of priority over other iterative or agile traditions. See also [the personal historical anchors of the Cogentia pipeline](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/pipeline.md#9-personal-historical-anchors).
+
+The parallel with **Programmable Fractanet** is economic rather than merely stylistic:
+
+- Waterfall sought to reduce the probability of expensive late corrections by investing heavily in advance specification and design. Short iterative cycles change the conditions that made that expenditure rational: earlier contact with Reality lowers the expected cost of discovering and repairing defects.
+- Configuration-driven platforms seek to reduce the need for bespoke programming by investing in predefined behaviour, generic frameworks and restricted declarative languages. Coding Agents change those conditions too: the marginal cost of producing and adapting executable code can fall dramatically.
+- In both transitions, a constraint that was historically expensive becomes less expensive. Reconsider mechanisms designed primarily to avoid that cost, rather than preserving them as universal rules. This does not imply that either advance analysis or configuration becomes useless.
+
+The direction is to let people increasingly express ends in natural language and let Coding Agents program the means, primarily in Inox where appropriate. Preserve the finality, executable program, and observable evidence of effect as distinct, linked artifacts. Prefer small composable verbs, executable domain libraries and concrete adapters over a speculative universal configuration vocabulary. Grow reusable abstractions from actual uses; do not make a new framework a prerequisite for the first useful program.
+
+> Declare the ends, program the means, verify the effects.
+> Déclarer les fins, programmer les moyens, vérifier les effets.
+
+Organic Development concerns how the system grows; Programmable Fractanet concerns what the system is capable of becoming. In combination, they make active portability operational: agents can construct, test, repair or replace a means of execution as the need arises. The existing [Super Agile regime](https://github.com/JeanHuguesRobert/cogentia/blob/main/instructions/AGENTS.policy-engineering.md#super-agile--forward-only-development-live-reality-tests) and FixBugsFirst embody the short feedback and repair loop; they do not need a new parallel policy.
+
+**Reality Test:** use the Looking for Gaffory directory as a bounded experiment in programmable Web interfaces: express the intended reader experience in natural language, build the reusable HTML/table vocabulary mainly in Inox, use existing browser libraries through small adapters when helpful, and compare the resulting program with the current generator. Measure total lifecycle cost, including coding inference, verification, time to Reality, time to effective repair, dependency and maintenance burden, and Principal attention. The decrease in code-production cost is the motivating hypothesis, not a quantified result of this experiment yet. The already useful HTML projection remains a reference for observable behaviour.
 
 ## 23. Fractanet as distributed gateway mesh
 
