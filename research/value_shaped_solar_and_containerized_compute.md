@@ -473,6 +473,8 @@ The [New Social Contract research note](https://github.com/JeanHuguesRobert/baro
 ### Backlinks
 
 *These documents link to this file:*
+- [Le Nouveau Contrat Social — autonomie cognitive, Nature et patrimoine commun](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/doctrine/nouveau-contrat-social.md)
+- [Minitelia — hypothèses économiques et épreuves du Réel](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/capable/annexes/2026-11-27-minitelia-hypotheses-et-epreuves.md)
 - [Concept Index — FractaVolta](concepts.md)
 - [Research Index — FractaVolta](index.md)
 - [Value-Shaped Solar and Containerized Compute — moved](../value_shaped_solar_and_containerized_compute.md)

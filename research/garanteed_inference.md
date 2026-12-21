@@ -996,5 +996,6 @@ FractaVolta's space is the layer between the two:
 ### Backlinks
 
 *These documents link to this file:*
+- [IA pour tous, IA pour chacun](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/ia_pour_tous_ia_pour_chacun.md)
 - [Research Index — FractaVolta](index.md)
 <!-- END_AUTO: backlinks -->

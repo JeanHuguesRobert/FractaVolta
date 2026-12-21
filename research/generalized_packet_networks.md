@@ -1177,6 +1177,8 @@ Whether GPN is a useful framework will be determined by deployment, measurement,
 ### Backlinks
 
 *These documents link to this file:*
+- [Grammaires génératives — Corsica2038 comme banc d'essai](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/projects/2038/annexes/grammaires-generatives.md)
+- [OpenPowerHub 48V — rattachement au corpus et cahier de validation](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/openpowerhub_48v_rattachement_corpus.md)
 - [Rendre capable — noyau doctrinal provisoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md)
 - [Cognitive Packet Switching](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/cognitive_packet_switching.md)
 - [FractaXXXX — A Generative Grammar of Possibilities](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fractaxxxx.md)
