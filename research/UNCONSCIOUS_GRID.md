@@ -420,6 +420,7 @@ The antifragility of the energy layer **propagates structurally** to the inferen
 
 *These documents link to this file:*
 - [Rendre capable — noyau doctrinal provisoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md)
+- [FBP, Forth and Cognitive Packet Switching — Intellectual Lineage and Missing Mechanisms](https://github.com/JeanHuguesRobert/cogentia/blob/main/research/fbp_forth_cps_lineage_and_gaps.md)
 - [Concept Index — FractaVolta](concepts.md)
 - [Energy packets](../docs/energy-packets.md)
 - [For deployers](../docs/for-deployers.md)

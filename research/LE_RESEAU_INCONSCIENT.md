@@ -422,6 +422,7 @@ L'antifragilité de la couche énergétique **se propage structurellement** à l
 ### Backlinks
 
 *These documents link to this file:*
+- [OpenPowerHub 48V — rattachement au corpus et cahier de validation](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/openpowerhub_48v_rattachement_corpus.md)
 - [Rendre capable — noyau doctrinal provisoire](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/noyau_doctrinal_rendre_capable.md)
 - [Stigmergie sans limite haute](https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/stigmergie_sans_limite_haute.md)
 - [Energy packets](../docs/energy-packets.md)
