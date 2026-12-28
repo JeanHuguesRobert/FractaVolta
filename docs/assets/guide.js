@@ -720,8 +720,11 @@
     }
 
     async function ask(question) {
-      var history = guideHistoryPayload();
-      addMessage("user", question, true);
+      var disclosure = root.querySelector(".guide-widget__cloudflare-consent");
+      var pilot = Boolean(disclosure && disclosure.checked);
+      if (disclosure) disclosure.checked = false;
+      var history = pilot ? [] : guideHistoryPayload();
+      addMessage("user", question, !pilot);
       var pending = addProgress();
       submit.disabled = true;
       try {
@@ -732,13 +735,15 @@
             "Content-Type": "application/json",
             "Accept": "text/event-stream, application/json",
           },
-          body: JSON.stringify({ question: question, locale: locale, stream: true, history: history }),
+          body: JSON.stringify(pilot
+            ? { question: question, locale: locale, stream: true, profile: "fractavolta", synthesis_policy: "cloudflare_resident", cloudflare_disclosure_confirmed: true }
+            : { question: question, locale: locale, stream: true, history: history }),
         });
         var data = await readGuideResponse(response, pending);
         if (!response.ok || !data || data.ok === false) {
           throw new Error((data && data.message) || text("The Guide is unavailable.", "Le Guide est indisponible."));
         }
-        addAnswer(data, true);
+        addAnswer(data, !pilot);
       } catch (error) {
         pending.remove();
         addMessage("error", error.message || text("The Guide is unavailable.", "Le Guide est indisponible."));

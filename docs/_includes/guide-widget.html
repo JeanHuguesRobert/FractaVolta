@@ -90,6 +90,10 @@
         {% if guide_lang == 'fr' %}Question{% else %}Question{% endif %}
       </label>
       <textarea id="fractavolta-guide-question" class="guide-widget__input" name="question" rows="3" maxlength="1200" required></textarea>
+      <label class="guide-widget__note">
+        <input type="checkbox" class="guide-widget__cloudflare-consent">
+        {% if guide_lang == 'fr' %}Pilote gratuit : j'accepte la transmission de cette question, sans historique, à Cloudflare Workers AI.{% else %}Free pilot: I agree to send this question, without conversation history, to Cloudflare Workers AI.{% endif %}
+      </label>
       <button class="guide-widget__submit" type="submit">
         {% if guide_lang == 'fr' %}Demander{% else %}Ask{% endif %}
       </button>
