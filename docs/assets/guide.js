@@ -385,7 +385,7 @@
 
       var panel = document.createElement("div");
       panel.className = "guide-widget__handoff-panel";
-      panel.hidden = true;
+      panel.hidden = !(data && data.mode === "documentary_fallback");
 
       var intro = document.createElement("p");
       intro.className = "guide-widget__handoff-help";
@@ -442,6 +442,7 @@
     }
 
     function buildAgentPrompt(data) {
+      if (data && data.fallback && typeof data.fallback.prompt === "string") return data.fallback.prompt;
       var question = String((data && data.question) || "").trim();
       var answer = String((data && data.answer) || "").trim();
       var sources = Array.isArray(data && data.sources) ? data.sources.slice(0, 8) : [];
@@ -454,6 +455,9 @@
           "You are helping me deepen a public FractaVolta Guide answer. Stay grounded in the supplied public sources. Distinguish corpus sources from web sources. If evidence is insufficient, say so.",
           "Aidez-moi a approfondir une reponse du Guide public FractaVolta. Restez ancre dans les sources publiques fournies. Distinguez les sources du corpus des sources web. Si les preuves sont insuffisantes, dites-le."
         ),
+        "",
+        "https://fractavolta.com/",
+        "https://corpus.fractavolta.com/llms.txt",
         "",
         text("## My question", "## Ma question"),
         question || text("No question captured.", "Aucune question capturee."),
@@ -746,7 +750,15 @@
         addAnswer(data, !pilot);
       } catch (error) {
         pending.remove();
-        addMessage("error", error.message || text("The Guide is unavailable.", "Le Guide est indisponible."));
+        var prompt = [
+          text("Help me investigate this question in the public FractaVolta corpus. Read the sources and cite the relevant passages.", "Aidez-moi à étudier cette question dans le Corpus public de FractaVolta. Lisez les sources et citez les passages pertinents."),
+          "https://fractavolta.com/",
+          "https://corpus.fractavolta.com/llms.txt",
+          text("Question: ", "Question : ") + question
+        ].join("\n\n");
+        addAnswer({mode:"documentary_fallback",question:question,
+          answer:text("Synthesis is unavailable. Continue with your own agent using the context below.", "Synthèse indisponible. Poursuivez avec votre agent personnel grâce au contexte ci-dessous."),
+          fallback:{prompt:prompt},sources:[]},false);
       } finally {
         submit.disabled = false;
       }
