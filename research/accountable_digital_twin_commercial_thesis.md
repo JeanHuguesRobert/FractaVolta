@@ -3,7 +3,7 @@ title: "Accountable Digital Twins — Commercial Thesis for FractaVolta"
 author: "Jean Hugues Noël Robert"
 language: en
 date: "2026-08-08"
-last_modified_at: "2026-08-08"
+last_modified_at: "2026-12-29"
 version: "0.1"
 status: "working source — human-directed, competitive validation pending"
 document_role: "source"
@@ -308,6 +308,16 @@ Professional customers may pay for scarce or responsibility-bearing services suc
 - audit/export tooling.
 
 The commercial object is **operational capability and responsibility**, not proprietary enclosure of the protocol or corpus.
+
+## 9.1 Insurance-enabled accountability — Conformité par Nature (Principal orientation, 2026-12-29)
+
+The Principal identifies robust COP/Archia Act traceability as a commercial product opportunity: organizations adopting independently verifiable accountability infrastructure may qualify for more favorable AI insurance terms. FractaVolta, as the envisaged impact-oriented enterprise, could capture part of the resulting economic value through integration, operation, evidence export, support and assurance-readiness services, and redirect part of its net contribution toward IA Pour Tous / IA Pour Chacun, consistent with the [existing cross-subsidy doctrine](commercial_cross_subsidy_model.md). Research funding for the independent PrivAI initiative is another potential destination. This is a research and commercial hypothesis, not a quoted premium, binding offer, existing partnership or institutional financing commitment.
+
+The Principal's division of responsibilities is explicit: **FractaVolta produces infrastructure designed to be compliant by nature (Conformité par Nature); PrivAI audits and, when its institutional competence and procedures are established, certifies independently.** Cogentia/COP supplies open protocols and implementations; insurers retain underwriting and claims decisions. Compliance by nature means that relevant controls and evidence arise from ordinary operation, not a retrospective compliance theatre. It does not mean automatic certification or universal legal compliance. Distinguish product design, actual deployment and ongoing use. PrivAI's [charter](https://github.com/acorsica/privai/blob/main/charte.md) already requires open references, impartiality and no self-certification. Its [STAKE/GAGE framework](https://github.com/acorsica/privai/blob/main/assurance/stake_gage.md) provides an existing basis for evidence-based tests. Certification of equivalent implementations must remain possible without buying FractaVolta services; neither funding nor a common origin confers control over audit conclusions. Audit fees or research support must not depend on a favorable result.
+
+External work and potential friends: [Xu, Dai, Yang and Zhang, Trace-Economic Underwriting](https://arxiv.org/abs/2606.16465), submitted 15 June and revised 11 August 2026, maps agent traces to economic exposure and claimable losses; its experiments are not observed commercial premium reductions. [Munich Re aiSure](https://www.munichre.com/en/solutions/for-industry-clients/insure-ai/faq.html) links model quality and stability to premiums. [AIUC](https://www.aiuc.com/) combines agent standards, audits and insurance, with [independent audit cooperation](https://www.aiuc.com/research/announcements/schellman-becomes-first-aiuc1-auditor). [Sophos/Measured](https://www.sophos.com/en-us/blog/sophos-announces-partnership-with-measured-analytics-and-insurance) and [Cloudflare](https://www.cloudflare.com/partners/cyber-risk/) provide cyber-insurance precedents. [ISO/IEC 17065:2026](https://www.iso.org/standard/17065) and [ISO/IEC 17021-1:2015](https://www.iso.org/standard/61651.html) are useful institutional references for impartial product/service and management-system certification respectively, not accreditation claims.
+
+Product hypothesis: an insurer-consumable, portable evidence projection from existing COP records, not another ledger or per-act permission system. Connect actual mandate/version and scope, responsible actor, act and observed effects, resource/exposure measures, evidence coverage and gaps, incidents and material non-acts, correction/recovery and cost, revocation and independently reproducible control tests. Reconcile against external effects: cryptographic integrity alone does not establish completeness or truth. Minimize disclosures and retain custody and contestability; do not monetize personal cognitive traces. Distinguish measured exposure, actual losses, near misses, estimates and insured losses. Use ordinary operating evidence and existing audit opportunities. Test an existing bounded accountable-twin workflow with potential underwriting and audit partners; compare actual terms (premium, deductible, limits, exclusions) and total risk cost rather than assuming a discount. No new certification scheme, mandatory audit ceremony or insurance intermediation is established by this note. Material drafting: ChatGPT GPT-6.2.
 
 ## 10. What FractaVolta must not claim prematurely
 
