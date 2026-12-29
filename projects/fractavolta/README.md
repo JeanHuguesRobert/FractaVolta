@@ -38,4 +38,4 @@ Le [site existant FractaVolta](https://fractavolta.com/) constitue sa face Web ;
 - [Guide public existant](https://fractavolta.com/fr/guide) et [profil documentaire préparé](guide-profile.yml)
 - [Éditions](editions/index.md) et [raccordement à la publication](deploy/README.md)
 
-État au 29 décembre 2026 : première composition de travail dans le dépôt. Le site existant répond en HTTPS ; le manuscrit n’y est pas encore publié et aucune édition n’est gelée. Le Livre n’est ni une offre commerciale ni une nouvelle personne morale.
+État au 29 décembre 2026 : première composition de travail publiée sur [la face Livre du site existant](https://fractavolta.com/book.html), vérifiée en HTTPS. Aucune édition n’est gelée. Le Livre n’est ni une offre commerciale ni une nouvelle personne morale.
