@@ -1,0 +1,17 @@
+schema: living-book.index-key-policy/v0
+book: fractavolta
+visibility: public
+# Editorial selection for the index, independent of the current occurrences.
+add:
+  - id: stockage
+    label: Stockage
+    forms: [stockage, stockages]
+  - id: paquets-energie
+    label: Paquets d’énergie
+    forms: [paquet d’énergie, paquets d’énergie, énergie-paquet, énergie-paquets]
+  - id: courant-continu
+    label: Courant continu
+    forms: [courant continu, DC-native]
+  - id: seconde-vie
+    label: Seconde Vie
+    forms: [Seconde Vie]
