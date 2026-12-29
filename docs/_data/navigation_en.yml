@@ -3,6 +3,8 @@ main:
     url: /
   - title: Living Book (FR)
     url: /book.html
+  - title: Corpus and index
+    url: https://corpus.fractavolta.com/livres-vivants/fractavolta
   - title: Guide
     url: /guide
   - title: Agent John
