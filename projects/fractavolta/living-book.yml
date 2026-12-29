@@ -1,0 +1,26 @@
+schema: living-book/v1
+book:
+  id: fractavolta
+  title: FractaVolta
+  subtitle: Du soleil à la capacité locale
+  canonical_host: fractavolta.com
+  language: fr
+  description: >-
+    Comprendre FractaVolta, ses origines, sa recherche, ses architectures et ses
+    réalisations, de l'énergie à l'intelligence collective.
+institution:
+  publisher: C.O.R.S.I.C.A.
+  research_unit: Institut Mariani
+  editorial_director: Jean Hugues Noël Robert
+  license: CC BY-SA 4.0
+editorial:
+  book: true
+  magazine: true
+  site: true
+  guide: true
+  contributions: true
+  janus: true
+magazine:
+  mode: local
+projection:
+  selection: projections/n1-working.yml

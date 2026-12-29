@@ -1,0 +1,16 @@
+schema: fractavolta.guide_profile.v1
+profile: fractavolta
+name: Guide public — FractaVolta
+base_url: https://cogentia.fractavolta.com
+endpoint: /guide/chat
+status: prepared
+description: Profil documentaire du Livre à raccorder au Guide FractaVolta existant
+  ; aucune modification d'admission.
+corpus_manifest: projects/fractavolta/corpus.yml
+sources:
+- projects/fractavolta/manuscript/README.md
+- projects/fractavolta/manuscript/01-de-lenergie-a-la-capacite.md
+- README.md
+- research/fractavolta_seconde_vie_corse.md
+- research/dc_native_epn.md
+- research/electricity_in_containers.md

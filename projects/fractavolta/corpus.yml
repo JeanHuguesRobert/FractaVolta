@@ -1,0 +1,45 @@
+schema: fractavolta.corpus.v0
+project: FractaVolta
+slug: fractavolta
+status: working
+language: fr
+visibility: public
+updated: '2026-12-29'
+source_of_truth: FractaVolta repository and referenced sovereign sources; no duplication
+target_identity: https://fractavolta.com
+target_identity_status: existing website HTTP 200 verified 2026-12-29; book reader
+  not yet published
+architecture:
+  book_manifest: projects/fractavolta/living-book.yml
+  implementation: projects/fractavolta/architecture.md
+  editorial: projects/fractavolta/editorial-architecture.md
+  project_index: projects/fractavolta/README.md
+  manuscript: projects/fractavolta/manuscript/
+  magazine: projects/fractavolta/magazine/
+  annexes: projects/fractavolta/annexes/
+  editions: projects/fractavolta/editions/index.md
+  projections: projects/fractavolta/projections/
+  deploy: projects/fractavolta/deploy/README.md
+  guide_profile: projects/fractavolta/guide-profile.yml
+  site: docs/
+sources:
+- id: livre-vivant
+  path: https://github.com/JeanHuguesRobert/barons-Mariani/blob/main/research/livre_vivant.md
+  role: editorial-grammar
+  required: true
+- id: presentation
+  path: README.md
+  role: orientation
+  required: true
+- id: site-fr
+  path: docs/fr/index.md
+  role: public-web
+- id: seconde-vie
+  path: research/fractavolta_seconde_vie_corse.md
+  role: research
+- id: dc-native
+  path: research/dc_native_epn.md
+  role: research
+- id: containers
+  path: research/electricity_in_containers.md
+  role: research
