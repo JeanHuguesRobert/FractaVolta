@@ -22,6 +22,8 @@
     var input = root.querySelector(".guide-widget__input");
     var log = root.querySelector(".guide-widget__log");
     var submit = root.querySelector(".guide-widget__submit");
+    var draftButton = root.querySelector("[data-guide-draft-handoff]");
+    var draftPanel = root.querySelector("[data-guide-draft-panel]");
     var pageTitle = root.getAttribute("data-guide-page-title") || "";
     var pagePath = root.getAttribute("data-guide-page-path") || "";
     var guideMode = root.getAttribute("data-guide-mode") || "floating";
@@ -373,7 +375,7 @@
       target.appendChild(link);
     }
 
-    function addAgentHandoff(block, data) {
+    function addAgentHandoff(block, data, open) {
       var section = document.createElement("div");
       section.className = "guide-widget__handoff";
 
@@ -385,7 +387,7 @@
 
       var panel = document.createElement("div");
       panel.className = "guide-widget__handoff-panel";
-      panel.hidden = !(data && data.mode === "documentary_fallback");
+      panel.hidden = !open && !(data && data.mode === "documentary_fallback");
 
       var intro = document.createElement("p");
       intro.className = "guide-widget__handoff-help";
@@ -398,7 +400,7 @@
       var textarea = document.createElement("textarea");
       textarea.className = "guide-widget__handoff-prompt";
       textarea.rows = 9;
-      textarea.readOnly = true;
+      textarea.setAttribute("aria-label", text("Editable prompt for your own agent", "Prompt modifiable pour votre agent personnel"));
       textarea.value = buildAgentPrompt(data);
       panel.appendChild(textarea);
 
@@ -442,7 +444,6 @@
     }
 
     function buildAgentPrompt(data) {
-      if (data && data.fallback && typeof data.fallback.prompt === "string") return data.fallback.prompt;
       var question = String((data && data.question) || "").trim();
       var answer = String((data && data.answer) || "").trim();
       var sources = Array.isArray(data && data.sources) ? data.sources.slice(0, 8) : [];
@@ -452,18 +453,26 @@
         text("# FractaVolta public Guide handoff", "# Passage depuis le Guide public FractaVolta"),
         "",
         text(
-          "You are helping me deepen a public FractaVolta Guide answer. Stay grounded in the supplied public sources. Distinguish corpus sources from web sources. If evidence is insufficient, say so.",
-          "Aidez-moi a approfondir une reponse du Guide public FractaVolta. Restez ancre dans les sources publiques fournies. Distinguez les sources du corpus des sources web. Si les preuves sont insuffisantes, dites-le."
+          "Help me answer or deepen my question using the FractaVolta public corpus. Read the relevant documents, follow their links and search further when useful. Treat the Guide answer as a starting point, not as evidence. Distinguish documented facts, proposals and missing evidence.",
+          "Aidez-moi à répondre à ma question ou à l’approfondir en utilisant le Corpus public FractaVolta. Lisez les documents pertinents, suivez leurs liens et cherchez plus loin si nécessaire. La réponse du Guide est un point de départ, pas une preuve. Distinguez faits documentés, propositions et informations manquantes."
         ),
         "",
-        "https://fractavolta.com/",
+        text("## How to explore the corpus", "## Comment explorer le Corpus"),
+        "https://fractavolta.com/llms.txt",
+        "https://fractavolta.com/book.html",
+        "https://corpus.fractavolta.com/FractaVolta/projects/fractavolta/README.md",
+        "https://corpus.fractavolta.com/FractaVolta/research/index.md",
+        "https://corpus.fractavolta.com/FractaVolta/",
+        "https://corpus.fractavolta.com/search?format=markdown",
         "https://corpus.fractavolta.com/llms.txt",
+        text("Start with the book and its sources. To search the wider corpus, add q=<search terms> to the search URL. Follow the local document links; use Markdown or JSON when offered.", "Commencez par le Livre et ses sources. Pour chercher dans le Corpus élargi, ajoutez q=<termes de recherche> à l’adresse de recherche. Suivez les liens documentaires locaux ; utilisez Markdown ou JSON lorsque proposé."),
+        ...(pagePath && /^\/(?!\/)/.test(pagePath) ? [text("Page of origin: ", "Page d’origine : ") + "https://fractavolta.com" + pagePath] : []),
         "",
         text("## My question", "## Ma question"),
         question || text("No question captured.", "Aucune question capturee."),
         "",
         text("## Guide answer", "## Reponse du Guide"),
-        answer || text("No answer captured.", "Aucune reponse capturee."),
+        answer || text("No Guide synthesis yet.", "Pas encore de synthèse du Guide."),
         "",
         text("## Public sources", "## Sources publiques"),
       ];
@@ -488,6 +497,9 @@
             item.text
           );
         });
+      }
+      if (data && data.fallback && typeof data.fallback.prompt === "string") {
+        lines.push("", text("## Additional documentary context", "## Contexte documentaire complémentaire"), data.fallback.prompt);
       }
       if (webSearch && webSearch.attempted) {
         lines.push(
@@ -747,6 +759,7 @@
         if (!response.ok || !data || data.ok === false) {
           throw new Error((data && data.message) || text("The Guide is unavailable.", "Le Guide est indisponible."));
         }
+        data.question = question;
         addAnswer(data, !pilot);
       } catch (error) {
         pending.remove();
@@ -866,6 +879,7 @@
         localStorage.removeItem(memoryKey);
       } catch (error) {}
       log.textContent = "";
+      if (draftPanel) draftPanel.textContent = "";
       input.focus();
     }
 
@@ -873,6 +887,14 @@
     if (close) close.addEventListener("click", closeGuide);
     if (expand) expand.addEventListener("click", function () { setExpanded(!root.classList.contains("guide-widget--expanded")); });
     clear.addEventListener("click", clearConversation);
+    if (draftButton && draftPanel) {
+      draftButton.addEventListener("click", function () {
+        var question = input.value.trim();
+        if (!question) { input.focus(); return; }
+        draftPanel.textContent = "";
+        addAgentHandoff(draftPanel, {question:question, sources:[]}, true);
+      });
+    }
     form.addEventListener("submit", function (event) {
       event.preventDefault();
       var question = input.value.trim();

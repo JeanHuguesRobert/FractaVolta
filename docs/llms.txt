@@ -1,0 +1,15 @@
+# FractaVolta — public knowledge and Living Book
+
+> Site and research corpus. Read the underlying documents before concluding; distinguish observed realizations, prototypes, proposals and open questions.
+
+- [Website](https://fractavolta.com/)
+- [French Living Book — working reading projection](https://fractavolta.com/book.html)
+- [Book source and navigation](https://corpus.fractavolta.com/FractaVolta/projects/fractavolta/README.md)
+- [Book manuscript outline](https://corpus.fractavolta.com/FractaVolta/projects/fractavolta/manuscript/README.md)
+- [FractaVolta public repository browser](https://corpus.fractavolta.com/FractaVolta/)
+- [FractaVolta research index](https://corpus.fractavolta.com/FractaVolta/research/index.md)
+- [Public Guide](https://fractavolta.com/fr/guide)
+- [Public Corpus search](https://corpus.fractavolta.com/search?format=markdown)
+- [Corpus navigation for agents](https://corpus.fractavolta.com/llms.txt)
+
+The repository browser is a public view of the current published sources. Use its normal links and Markdown/JSON representations where offered. The full Corpus contains cross-project sources; expand the search only as useful for the question.

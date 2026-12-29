@@ -1,6 +1,8 @@
 main:
   - title: Accueil
     url: /fr/
+  - title: Livre Vivant
+    url: /book.html
   - title: Guide
     url: /fr/guide
   - title: Agent John

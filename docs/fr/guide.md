@@ -12,6 +12,8 @@ date: "2026-06-22"
 status: "active — page dédiée au Guide public"
 ---
 
+Chaque réponse est accompagnée d’un prompt modifiable pour votre propre IA, avec la question, les sources et les moyens d’explorer le Corpus. Vous pouvez également le préparer à partir de la question saisie sans appeler le Guide.
+
 Le Guide répond uniquement à partir du **corpus public**. Il cite ses sources, distingue ce qui est établi de ce qui reste à vérifier, et n'expose ni chemins locaux ni contenus privés.
 
 Pour parler à l'**agent public nommé** (même moteur, identité d'agent, fils dans le navigateur, consentement RGPD), utilisez [Agent John](/fr/john).

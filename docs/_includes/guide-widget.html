@@ -97,6 +97,10 @@
       <button class="guide-widget__submit" type="submit">
         {% if guide_lang == 'fr' %}Demander{% else %}Ask{% endif %}
       </button>
+      <button type="button" class="guide-widget__handoff-toggle" data-guide-draft-handoff>
+        {% if guide_lang == 'fr' %}Préparer un prompt pour mon IA{% else %}Prepare a prompt for my own AI{% endif %}
+      </button>
     </form>
+    <div data-guide-draft-panel></div>
   </div>
 </section>

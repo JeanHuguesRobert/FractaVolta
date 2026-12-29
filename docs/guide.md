@@ -12,6 +12,8 @@ date: "2026-06-22"
 status: "active — dedicated public Guide page"
 ---
 
+Every answer includes an editable prompt for your own AI, with the question, sources and ways to explore the corpus. You can also prepare it from your draft question without calling the Guide.
+
 The Guide answers from the **public corpus only**. It cites sources, separates what is certain from what still needs checking, and keeps local paths and private material out of view.
 
 To talk to the **named public agent** (same engine, agent identity, browser-local threads, RGPD consent), use [Agent John](/john).
