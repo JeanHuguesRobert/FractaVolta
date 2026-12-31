@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-31'
 title: Institutional context
 subtitle: How FractaVolta relates to C.O.R.S.I.C.A. and Institut Mariani.
 lang: en
@@ -23,6 +24,12 @@ This incubation means shared research, methods, doctrine, corpus navigation, and
 **Institut Mariani** is the R&D organ: research notes, methods, prototypes, doctrine, corpus hygiene, and technical prefiguration.
 
 **FractaVolta** is the operational energy, compute, cognition, and civic-continuity stack being developed from that research. It is intended to become a distinct commercial or operational vehicle where deployments, contracts, responsibilities, and liabilities require a separate legal frame.
+
+## Open-source commons and shared infrastructure
+
+Through Institut Mariani, C.O.R.S.I.C.A. supports open-source software development and manages shared digital infrastructure that runs this software. Actual use feeds research and improvements to the commons. Fracta2 is currently its principal server; compute capabilities remain designed for distributed execution. Initiatives may reuse these programs on their own infrastructure under their respective licenses.
+
+Shared technical infrastructure does not mean that the association commercially operates FractaVolta. See the [cross-corpus institutional clarification](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/acorsica-et-corpus.md).
 
 ## Why this matters
 

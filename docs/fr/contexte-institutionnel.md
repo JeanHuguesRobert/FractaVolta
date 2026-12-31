@@ -1,4 +1,5 @@
 ---
+last_modified_at: '2026-12-31'
 title: Contexte institutionnel
 subtitle: Comment FractaVolta est liee a C.O.R.S.I.C.A. et a l'Institut Mariani.
 lang: fr
@@ -23,6 +24,12 @@ Cette incubation signifie : recherche partagee, methodes, doctrine, navigation d
 **Institut Mariani** est l'organe de R&D : notes de recherche, methodes, prototypes, doctrine, hygiene du corpus et prefiguration technique.
 
 **FractaVolta** est la pile operationnelle energie, calcul, cognition et continuite civique issue de cette recherche. Elle a vocation a disposer d'un vehicule commercial ou operationnel distinct lorsque les deploiements, contrats, responsabilites et risques demandent un cadre juridique separe.
+
+## Communs logiciels et infrastructure mutualisée
+
+C.O.R.S.I.C.A., à travers son Institut Mariani, soutient le développement de logiciels open source et gère une infrastructure numérique mutualisée qui met en œuvre ces logiciels. Leur utilisation nourrit la recherche et l'amélioration des communs. Fracta2 est actuellement le serveur principal de cette infrastructure ; les fonctions de calcul restent conçues pour une exécution distribuée. Les initiatives peuvent réutiliser ces logiciels sur leurs propres infrastructures, selon leurs licences respectives.
+
+Cette mutualisation technique ne constitue pas une exploitation commerciale de FractaVolta par l'association. Voir la [clarification institutionnelle transversale](https://github.com/JeanHuguesRobert/JeanHuguesRobert/blob/main/research/acorsica-et-corpus.md).
 
 ## Pourquoi cette distinction compte
 
